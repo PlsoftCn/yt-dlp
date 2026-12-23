@@ -132,3 +132,7 @@ yt-dlp-plugins
 
 # Packages
 yt_dlp_ejs/
+
+# local build env
+.venv-build/
+.build-wheels/
